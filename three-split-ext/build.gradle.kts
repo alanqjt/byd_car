@@ -18,6 +18,10 @@ android {
         versionName = "1.1"
     }
 
+    base {
+        archivesName.set("${project.name}-v${defaultConfig.versionName}")
+    }
+
     val signingDir = rootProject.file("signing")
     val signingPropsFile = signingDir.resolve("signing.properties")
     val unifiedSigning = if (signingPropsFile.isFile) {

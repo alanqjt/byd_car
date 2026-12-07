@@ -18,6 +18,10 @@ android {
         versionName = "1.10"
     }
 
+    base {
+        archivesName.set("${project.name}-v${defaultConfig.versionName}")
+    }
+
     val signingDir = rootProject.file("signing")
     val signingPropsFile = signingDir.resolve("signing.properties")
     val releaseSigning = if (signingPropsFile.isFile) {

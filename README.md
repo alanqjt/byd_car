@@ -22,5 +22,7 @@
 在项目根目录运行：
 
 ```bash
-bash ./gradlew :systemui-theme:testDebugUnitTest :systemui-theme:assembleDebug :systemui-theme:assembleRelease :gps-bias:testDebugUnitTest :gps-bias:assembleDebug :gps-bias:assembleRelease :three-split-ext:testDebugUnitTest :three-split-ext:assembleDebug :three-split-ext:assembleRelease
+bash ./gradlew testDebugUnitTest assembleRelease
 ```
+
+打包完成后，所有 Release APK 会自动去掉 `-release` 后缀并汇总到根目录 `build/apks/`（如 `systemui-theme-v1.2.apk`、`gps-bias-v1.10.apk`、`three-split-ext-v1.1.apk`）；执行 `./gradlew clean`（或 Android Studio 的 Clean Project）自动清空该目录，单模块 `:xxx:clean` 仅清除对应模块的 APK。
