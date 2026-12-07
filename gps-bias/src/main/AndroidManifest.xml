@@ -8,7 +8,7 @@
 
         <meta-data android:name="xposedmodule" android:value="true" />
         <meta-data android:name="xposeddescription"
-            android:value="在地图进程内按航向横移/纵移定位坐标，修正外置 GNSS 导致的车标左右偏移（兼容 system_server 路径及 GPSBridge time=0 崩溃防护）" />
+            android:value="在地图进程内按航向横移/纵移定位坐标，修正外置 GNSS 导致的车标左右偏移（兼容 system_server 路径及 GPSBridge time=0 崩溃防护）&#10;作者：by-可达鸭" />
         <meta-data android:name="xposedminversion" android:value="93" />
 
         <activity

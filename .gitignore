@@ -10,8 +10,10 @@ captures/
 .cxx/
 /work/
 /dist/
+/signing/
 /systemui-theme/signing/
 /gps-bias/signing/
+signing.properties
 *.p12
 *.keystore
 *.jks

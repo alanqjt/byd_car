@@ -26,4 +26,5 @@ dependencyResolutionManagement {
 rootProject.name = "byd_car"
 include(":systemui-theme")
 include(":gps-bias")
+include(":three-split-ext")
  

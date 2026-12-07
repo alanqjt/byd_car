@@ -105,7 +105,7 @@ adb shell "su -c 'sed -i s/^lat=.*/lat=-10.5/ /data/local/tmp/gpsbias.conf'"
 bash ./gradlew :gps-bias:assembleDebug :gps-bias:assembleRelease
 ```
 
-调试 APK 输出在 `gps-bias/build/outputs/apk/debug/gps-bias-debug.apk`，未签名发布 APK 输出在 `gps-bias/build/outputs/apk/release/gps-bias-release-unsigned.apk`。本地发布密钥备份在 `gps-bias/signing/module.keystore`（已加入 `.gitignore`）。
+本地存在根目录 `signing/` 配置时，`assembleDebug` 与 `assembleRelease` 均自动使用同一把统一证书签名（输出 `gps-bias-debug.apk` / `gps-bias-release.apk`，调试版与正式版可直接互相覆盖安装）。原 v1.9 历史密钥备份保留在 `gps-bias/signing/module.keystore`（已加入 `.gitignore`）。
 
 ## 部署
 
