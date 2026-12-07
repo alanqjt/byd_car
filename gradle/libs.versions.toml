@@ -1,0 +1,11 @@
+[versions]
+agp = "9.4.1"
+junit = "4.13.2"
+mmkv = "1.2.11"
+
+[libraries]
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+mmkv-static = { group = "com.tencent", name = "mmkv-static", version.ref = "mmkv" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }

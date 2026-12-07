@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application android:label="BYD 自动昼夜修复">
+        <meta-data android:name="xposedmodule" android:value="true" />
+        <meta-data android:name="xposeddescription" android:value="修复 SystemUI 自动昼夜强制夜间，并同步仪表小地图遮罩与昼夜状态&#10;作者：by-可达鸭" />
+        <meta-data android:name="xposedminversion" android:value="82" />
+    </application>
+</manifest>
